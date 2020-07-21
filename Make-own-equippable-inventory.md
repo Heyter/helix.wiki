@@ -26,3 +26,7 @@ function PLUGIN:InitializedPlugins()
 	end
 end
 ```
+
+-- Returns the actual size of the item.\
+-- By default, the item is set to the size of the inventory, to avoid this equippable_slot_realsize should be set. In this case, it will return the size of the item.\
+` inventory_object:SetData("equippable_slot_realsize", true) `
