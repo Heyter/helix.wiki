@@ -1,0 +1,1 @@
+ITEM.equip_slot_skip = true
